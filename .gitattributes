@@ -1,0 +1,4 @@
+* text=auto
+*.docx binary
+*.doc binary
+*.pdf binary

@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cài đặt và chạy",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/bat-dau.mjs",
+      "console": "integratedTerminal",
+      "autoAttachChildProcesses": false
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Đẩy lên GitHub",
+      "type": "process",
+      "command": "node",
+      "args": ["scripts/day-len-github.mjs"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Nạp lại luật",
+      "type": "process",
+      "command": "npm",
+      "windows": { "command": "npm.cmd" },
+      "args": ["run", "ingest"],
+      "problemMatcher": []
+    }
+  ]
+}

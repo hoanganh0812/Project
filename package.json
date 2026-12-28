@@ -1,0 +1,40 @@
+{
+  "name": "luat-an-ninh-mang-rag",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "bat-dau": "node scripts/bat-dau.mjs",
+    "github": "node scripts/day-len-github.mjs",
+    "tai-van-ban": "tsx scripts/tai-van-ban.ts",
+    "ingest": "tsx scripts/ingest.ts",
+    "hoi": "tsx scripts/hoi.ts",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sqlite-vec": "^0.1.9",
+    "unpdf": "^3.1.0",
+    "word-extractor": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/word-extractor": "^1.0.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

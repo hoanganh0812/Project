@@ -1,0 +1,95 @@
+[
+  {
+    "soHieu": "116/2025/QH15",
+    "ten": "Luật An ninh mạng",
+    "loai": "Luật",
+    "ngayBanHanh": "2025-12-10",
+    "ngayHieuLuc": "2026-07-01",
+    "ngayHetHieuLuc": null,
+    "file": "116-2025-QH15.txt",
+    "trang": "https://vbpl.moj.gov.vn/TW/Lists/vbpq/Attachments/187039/116.2025.QH15.docx"
+  },
+  {
+    "soHieu": "24/2018/QH14",
+    "ten": "Luật An ninh mạng",
+    "loai": "Luật",
+    "ngayBanHanh": "2018-06-12",
+    "ngayHieuLuc": "2019-01-01",
+    "ngayHetHieuLuc": "2026-07-01",
+    "file": "24-2018-QH14.docx"
+  },
+  {
+    "soHieu": "86/2015/QH13",
+    "ten": "Luật An toàn thông tin mạng",
+    "loai": "Luật",
+    "ngayBanHanh": "2015-11-19",
+    "ngayHieuLuc": "2016-07-01",
+    "ngayHetHieuLuc": "2026-07-01",
+    "file": "86-2015-QH13.docx"
+  },
+  {
+    "soHieu": "333/2026/NĐ-CP",
+    "ten": "Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật An ninh mạng",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "333-2026-ND-CP.pdf",
+    "taiVe": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/4/470335-1787890927_v1_1788486330_signed.pdf"
+  },
+  {
+    "soHieu": "332/2026/NĐ-CP",
+    "ten": "Nghị định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "332-2026-ND-CP.docx"
+  },
+  {
+    "soHieu": "331/2026/NĐ-CP",
+    "ten": "Nghị định về bảo vệ an ninh mạng đối với hệ thống thông tin",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "331-2026-ND-CP.docx",
+    "trang": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-331-2026-nd-cp-470334/67978.htm"
+  },
+  {
+    "soHieu": "330/2026/NĐ-CP",
+    "ten": "Nghị định xử phạt vi phạm hành chính về an ninh mạng và bảo vệ dữ liệu cá nhân",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "330-2026-ND-CP.docx"
+  },
+  {
+    "soHieu": "329/2026/NĐ-CP",
+    "ten": "Nghị định về lực lượng bảo vệ an ninh mạng",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "329-2026-ND-CP.docx"
+  },
+  {
+    "soHieu": "328/2026/NĐ-CP",
+    "ten": "Nghị định về phòng, chống tin giả, tin sai sự thật",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "328-2026-ND-CP.docx"
+  },
+  {
+    "soHieu": "327/2026/NĐ-CP",
+    "ten": "Nghị định về phòng ngừa, xử lý thông tin và hành vi xâm phạm an ninh quốc gia trên không gian mạng",
+    "loai": "Nghị định",
+    "ngayBanHanh": "2026-08-19",
+    "ngayHieuLuc": "2026-08-19",
+    "ngayHetHieuLuc": null,
+    "file": "327-2026-ND-CP.docx"
+  }
+]
